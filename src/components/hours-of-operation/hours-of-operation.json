@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hours_of_operation_hours_of_operations",
+  "info": {
+    "displayName": "hours of operation",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "sundays": {
+      "type": "string"
+    },
+    "weekdays": {
+      "type": "string"
+    },
+    "saturdays": {
+      "type": "string"
+    }
+  }
+}
